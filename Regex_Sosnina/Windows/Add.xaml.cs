@@ -78,7 +78,7 @@ namespace Regex_Sosnina.Windows
                 MessageBox.Show("Неправильно указан код подразделения");
                 return;
             }
-            //1234 567890
+            //0000 000000
             if (String.IsNullOrEmpty(SeriesAndNumber.Text) || !Classes.Common.CheckRegex.Match(@"^\d{4}\s\d{6}$", SeriesAndNumber.Text))
             {
                 MessageBox.Show("Неправильно указаны серия и номер");
