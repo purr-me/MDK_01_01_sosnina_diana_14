@@ -60,6 +60,46 @@ namespace Regex_Sosnina.Windows
                 return;
             }
 
+            //буквы/цифры/пробелы/знаки, 3–200
+            if (String.IsNullOrEmpty(Issued.Text) || !Classes.Common.CheckRegex.Match(@"^[А-Яа-яЁё0-9\s\-\.\,]{3,200}$", Issued.Text))
+            {
+                MessageBox.Show("Неправильно указано кем выдан паспорт");
+                return;
+            }
+            //дд.мм.гггг
+            if (String.IsNullOrEmpty(DateOfIssued.Text) || !Classes.Common.CheckRegex.Match(@"^\d{2}\.\d{2}\.\d{4}$", DateOfIssued.Text))
+            {
+                MessageBox.Show("Неправильно указана дата выдачи");
+                return;
+            }
+            //000−000
+            if (String.IsNullOrEmpty(DepartmentCode.Text) || !Classes.Common.CheckRegex.Match(@"^\d{3}-\d{3}$", DepartmentCode.Text))
+            {
+                MessageBox.Show("Неправильно указан код подразделения");
+                return;
+            }
+            //1234 567890
+            if (String.IsNullOrEmpty(SeriesAndNumber.Text) || !Classes.Common.CheckRegex.Match(@"^\d{4}\s\d{6}$", SeriesAndNumber.Text))
+            {
+                MessageBox.Show("Неправильно указаны серия и номер");
+                return;
+            }
+            //дд.мм.гггг
+            if (String.IsNullOrEmpty(DateOfBirth.Text) || !Classes.Common.CheckRegex.Match(@"^\d{2}\.\d{2}\.\d{4}$", DateOfBirth.Text))
+            {
+                MessageBox.Show("Неправильно указана дата рождения");
+                return;
+            }
+            //буквы/пробелы/знаки, 3–200
+            if (String.IsNullOrEmpty(PlaceOfBirth.Text) || !Classes.Common.CheckRegex.Match(@"^[А-Яа-яЁё\s\.\,\-]{3,200}$", PlaceOfBirth.Text))
+            {
+                MessageBox.Show("Неправильно указано место рождения");
+                return;
+            }
+
+
+
+
             if (EditPassport == null)
             {
                 EditPassport = new Classes.Passport();
