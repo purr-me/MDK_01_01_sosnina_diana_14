@@ -58,5 +58,25 @@ namespace Regex_Sosnina
             foreach (Classes.Passport Passport in Passports)
                 lv_passport.Items.Add(Passport);
         }
+
+        private void Search(object sender, TextChangedEventArgs e)
+        {
+            if (tbSearch.Text.Trim() == "")
+            {
+                LoadPassports();
+                return;
+            }
+
+            string find = tbSearch.Text.ToLower();
+            lv_passport.Items.Clear();
+            foreach (Classes.Passport Passport in Passports)
+            {
+                string fio = (Passport.Name + " " + Passport.FirstName + " " + Passport.LastName).ToLower();
+
+                if (fio.Contains(find))
+                    lv_passport.Items.Add(Passport);
+            }
+
+        }
     }
 }

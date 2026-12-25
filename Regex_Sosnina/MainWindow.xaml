@@ -5,9 +5,13 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Regex_Sosnina"
         mc:Ignorable="d"
-        Title="Паспортный стол" Height="50" Width="1020" MinHeight="450" MinWidth="1020">
+        Title="Паспортный стол" Height="500" Width="1020" MinHeight="500" MinWidth="1020">
     <Grid>
-        <ListView x:Name="lv_passport" Margin="10,10,10,40">
+
+        <Label Content="Поиск по ФИО:" HorizontalAlignment="Left" Margin="10,5,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="tbSearch" Height="23" Margin="100,10,10,0" VerticalAlignment="Top" TextChanged="Search"/>
+
+        <ListView x:Name="lv_passport" Margin="10,40,10,40">
             <ListView.View>
                 <GridView>
                     <GridViewColumn Header="Имя" Width="100" DisplayMemberBinding="{Binding Name}"/>
