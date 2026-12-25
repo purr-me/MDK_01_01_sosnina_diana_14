@@ -26,6 +26,52 @@ namespace Regex_Sosnina
         {
             InitializeComponent();
             init = this;
+
+
+            Passports.Add(new Classes.Passport
+            {
+                Name = "Иван",
+                FirstName = "Иванов",
+                LastName = "Иванович",
+                Issued = "ОВД города Москвы",
+                DateOfIssued = "01.01.2015",
+                DepartmentCode = "770-001",
+                SeriesAndNumber = "1234 567890",
+                DateOfBirth = "15.05.1990",
+                PlaceOfBirth = "г. Москва",
+                Image = "Images\\cat.jpg"
+            });
+
+            Passports.Add(new Classes.Passport
+            {
+                Name = "Мария",
+                FirstName = "Петрова",
+                LastName = "Сергеевна",
+                Issued = "ОВД города Санкт-Петербурга",
+                DateOfIssued = "10.10.2018",
+                DepartmentCode = "780-002",
+                SeriesAndNumber = "4321 098765",
+                DateOfBirth = "20.08.1995",
+                PlaceOfBirth = "г. Санкт-Петербург",
+                Image = "Images\\cat2.jpg"
+            });
+
+            Passports.Add(new Classes.Passport
+            {
+                Name = "Алексей",
+                FirstName = "Сидоров",
+                LastName = "Петрович",
+                Issued = "ОВД города Казани",
+                DateOfIssued = "05.05.2016",
+                DepartmentCode = "160-003",
+                SeriesAndNumber = "5678 112233",
+                DateOfBirth = "03.03.1985",
+                PlaceOfBirth = "г. Казань",
+                Image = ""
+            });
+
+            LoadPassports();
+
         }
 
         private void Add(object sender, RoutedEventArgs e)

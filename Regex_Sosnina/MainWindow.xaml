@@ -8,8 +8,8 @@
         Title="Паспортный стол" Height="500" Width="1020" MinHeight="500" MinWidth="1020">
     <Grid>
 
-        <Label Content="Поиск по ФИО:" HorizontalAlignment="Left" Margin="10,5,0,0" VerticalAlignment="Top"/>
-        <TextBox x:Name="tbSearch" Height="23" Margin="100,10,10,0" VerticalAlignment="Top" TextChanged="Search"/>
+        <Label Content="Поиск по ФИО:" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="tbSearch" Height="23" Margin="109,10,10,0" VerticalAlignment="Top" TextChanged="Search"/>
 
         <ListView x:Name="lv_passport" Margin="10,40,10,40">
             <ListView.View>
