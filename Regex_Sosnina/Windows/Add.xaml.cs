@@ -36,6 +36,10 @@ namespace Regex_Sosnina.Windows
                 DateOfBirth.Text = EditPassport.DateOfBirth;
                 PlaceOfBirth.Text = EditPassport.PlaceOfBirth;
 
+
+                ImagePath = EditPassport.Image;
+
+
                 BthAdd.Content = "Сохранить";
 
                 this.EditPassport = EditPassport;
@@ -115,8 +119,26 @@ namespace Regex_Sosnina.Windows
             EditPassport.DateOfBirth = DateOfBirth.Text;
             EditPassport.PlaceOfBirth = PlaceOfBirth.Text;
 
+
+            EditPassport.Image = ImagePath;
+
+
             MainWindow.init.LoadPassports();
             this.Close();
+        }
+
+
+
+        public string ImagePath = "";
+        private void AddImg(object sender, RoutedEventArgs e)
+        {
+            Microsoft.Win32.OpenFileDialog dlg = new Microsoft.Win32.OpenFileDialog();
+            dlg.Filter = "Картинки (*.png;*.jpg;*.jpeg)|*.png;*.jpg;*.jpeg";
+
+            if (dlg.ShowDialog() == true)
+            {
+                ImagePath = dlg.FileName;
+            }
         }
     }
 }

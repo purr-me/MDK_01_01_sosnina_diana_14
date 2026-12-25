@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Regex_Sosnina"
         mc:Ignorable="d"
-        Title="Паспортный стол" Height="50" Width="950" MinHeight="450" MinWidth="950">
+        Title="Паспортный стол" Height="50" Width="1020" MinHeight="450" MinWidth="1020">
     <Grid>
         <ListView x:Name="lv_passport" Margin="10,10,10,40">
             <ListView.View>
@@ -19,6 +19,15 @@
                     <GridViewColumn Header="Серия и номер" Width="100" DisplayMemberBinding="{Binding SeriesAndNumber}"/>
                     <GridViewColumn Header="Дата рождения" Width="100" DisplayMemberBinding="{Binding DateOfBirth}"/>
                     <GridViewColumn Header="Место рождения" Width="100" DisplayMemberBinding="{Binding PlaceOfBirth}"/>
+
+                    <GridViewColumn Header="Фото" Width="100">
+                        <GridViewColumn.CellTemplate>
+                            <DataTemplate>
+                                <Image Source="{Binding Image}" Width="60" Height="60" Stretch="Uniform"/>
+                            </DataTemplate>
+                        </GridViewColumn.CellTemplate>
+                    </GridViewColumn>
+
                 </GridView>
             </ListView.View>
         </ListView>

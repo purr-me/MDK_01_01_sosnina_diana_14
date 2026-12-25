@@ -18,5 +18,6 @@ namespace Regex_Sosnina.Classes
         public string DateOfBirth { get; set; }
         public string PlaceOfBirth { get; set; }
 
+        public string Image { get; set; }
     }
 }

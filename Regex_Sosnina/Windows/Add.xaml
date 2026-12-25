@@ -7,33 +7,34 @@
         mc:Ignorable="d"
         Title="Добавить паспорт" Height="565" Width="310" MinHeight="565" MinWidth="310" ResizeMode="NoResize">
     <Grid>
-        <Label Content="Имя:" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top"/>
-        <TextBox x:Name="Name" Height="23" Margin="10,36,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
-        
-        <Label Content="Фамилия:" HorizontalAlignment="Left" Margin="10,64,0,0" VerticalAlignment="Top"/>
-        <TextBox x:Name="FirstName" Height="23" Margin="10,90,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
-        
-        <Label Content="Отчество:" HorizontalAlignment="Left" Margin="10,118,0,0" VerticalAlignment="Top"/>
-        <TextBox x:Name="LastName" Height="23" Margin="10,144,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
-        
-        <Label Content="Паспорт выдан:" HorizontalAlignment="Left" Margin="10,172,0,0" VerticalAlignment="Top"/>
-        <TextBox x:Name="Issued" Height="23" Margin="10,198,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
-        
-        <Label Content="Дата выдачи:" HorizontalAlignment="Left" Margin="10,226,0,0" VerticalAlignment="Top"/>
-        <TextBox x:Name="DateOfIssued" Height="23" Margin="10,252,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
-        
-        <Label Content="Код подразделения:" HorizontalAlignment="Left" Margin="10,280,0,0" VerticalAlignment="Top"/>
-        <TextBox x:Name="DepartmentCode" Height="23" Margin="10,306,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
-        
-        <Label Content="Серия и номер:" HorizontalAlignment="Left" Margin="10,334,0,0" VerticalAlignment="Top"/>
-        <TextBox x:Name="SeriesAndNumber" Height="23" Margin="10,360,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
-        
-        <Label Content="Дата рождения:" HorizontalAlignment="Left" Margin="10,388,0,0" VerticalAlignment="Top"/>
-        <TextBox x:Name="DateOfBirth" Height="23" Margin="10,414,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
-        
-        <Label Content="Место рождения:" HorizontalAlignment="Left" Margin="10,442,0,0" VerticalAlignment="Top"/>
-        <TextBox x:Name="PlaceOfBirth" Height="23" Margin="10,468,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
-        
+        <Label Content="Имя (буквы):" HorizontalAlignment="Left" Margin="10,0,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="Name" Height="23" Margin="10,26,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
+
+        <Label Content="Фамилия (буквы):" HorizontalAlignment="Left" Margin="10,54,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="FirstName" Height="23" Margin="10,80,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
+
+        <Label Content="Отчество (буквы):" HorizontalAlignment="Left" Margin="10,108,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="LastName" Height="23" Margin="10,134,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
+
+        <Label Content="Паспорт выдан (буквы/цифры/пробелы/знаки >3):" HorizontalAlignment="Left" Margin="10,162,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="Issued" Height="23" Margin="10,188,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
+
+        <Label Content="Дата выдачи (дд.мм.гггг):" HorizontalAlignment="Left" Margin="10,216,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="DateOfIssued" Height="23" Margin="10,242,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
+
+        <Label Content="Код подразделения (000−000):" HorizontalAlignment="Left" Margin="10,270,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="DepartmentCode" Height="23" Margin="10,296,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
+
+        <Label Content="Серия и номер (0000 000000):" HorizontalAlignment="Left" Margin="10,324,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="SeriesAndNumber" Height="23" Margin="10,350,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
+
+        <Label Content="Дата рождения (дд.мм.гггг):" HorizontalAlignment="Left" Margin="10,378,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="DateOfBirth" Height="23" Margin="10,404,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
+
+        <Label Content="Место рождения (буквы/пробелы/знаки, >3):" HorizontalAlignment="Left" Margin="10,432,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="PlaceOfBirth" Height="23" Margin="10,458,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
+
         <Button x:Name="BthAdd" Click="AddPassport" Content="Добавить" HorizontalAlignment="Right" Margin="0,0,10,10" Width="75" VerticalAlignment="Bottom" Height="25"/>
+        <Button Content="Выбрать картинку" Click="AddImg" HorizontalAlignment="Left" Margin="10,492,0,0" Width="120" Height="24" VerticalAlignment="Top"/>
     </Grid>
 </Window>
